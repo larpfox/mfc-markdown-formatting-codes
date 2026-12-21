@@ -1,4 +1,4 @@
-<img width="300" height="" alt="hello (1)" src="https://github.com/user-attachments/assets/87483a90-79e6-492f-ac6a-8e2892f8824e" />
+hi im a very boring person bye
 <!--
 **larpfox/larpfox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
